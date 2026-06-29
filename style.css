@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    
+}
+
+.logo-img {
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+.me-auto {
+    background-color: 3B080D;
+}
+
+
+.dropdown-item:hover {
+    background-color: rgb(233, 166, 166);
+}
+
+.d-block {
+    object-fit: cover;
+    width: 650px;
+    height: 450px;
+}
+
+.carousel-inner {
+    border-radius: 10px;
+}
+
+.container-fluid {
+    text-align: center;
+
+}
+
+
+/* 2.color cuando el acordeon esta ABIERTO */
+.accordion-butoon:not(.collapse) {
+    background-color: #ffe6ef;
+    color: #a80000;
+    box-shadow: none;
+}
+
+.accordion-butoon:focus {
+    box-shadow: none;
+    
+}
+
+@media (min-width:900px) {
+    .hero {
+        min-height: 90dvh;
+    }
+}
+
+/* APLICAR MARGEN GLOBAL A LOS SALTOS */
+html {
+    scroll-padding-top: 100px;
+    scroll-behavior: smooth;
+}
